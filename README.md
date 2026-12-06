@@ -9,4 +9,4 @@
   * `mihart.bianca/problema1/problema_1.py`
   * `mihart.bianca/problema2/problema_2.py`
   * `mihart.bianca/problema2/data.csv`
-  * `mihart.bianca/Documentatie_tema_parcurs_E23.pdf`
+  * `mihart.bianca/Documentatie_tema_parcurs_E23.docx`
